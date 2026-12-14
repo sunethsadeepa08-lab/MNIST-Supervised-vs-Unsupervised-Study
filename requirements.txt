@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+tensorflow
+gradio
+opencv-python-headless
+joblib
